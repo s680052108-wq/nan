@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แผนที่วัดเมืองน่าน | เส้นทางแสวงบุญ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --map-gold: #b8860b; --map-red: #8b0000; }
+        body { background-color: #fdfaf5; }
+
+        .map-layout {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* ส่วนแสดงแผนที่ */
+        .map-display {
+            background: #e5e3df;
+            border-radius: 20px;
+            height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            border: 5px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .map-placeholder-text {
+            text-align: center;
+            color: #777;
+        }
+
+        .temple-list-sidebar {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .temple-route-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .temple-route-item:hover { transform: translateX(10px); }
+
+        .route-number {
+            background: var(--map-red);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 600;
+        }
+
+        .itinerary-card {
+            background: var(--map-red);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 992px) {
+            .map-layout { grid-template-columns: 1fr; }
+            .map-display { height: 400px; }
+        }
+    </style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">NAN<span>EXPLORER</span></a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="temple.html">กลับหน้าไหว้พระ</a></li>
+            <li><a href="contact.html" class="btn-contact">สอบถามเส้นทาง</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="section-title">
+            <h1 style="color: var(--map-red);">Temple Map & Itinerary</h1>
+            <p>วางแผนเดินสายไหว้พระในตัวเมืองน่าน เดินทางง่ายในรัศมี 2 กิโลเมตร</p>
+        </div>
+
+        <div class="map-layout">
+            
+            <section class="map-display">
+                <div class="map-placeholder-text">
+                    <p>📍 <strong>Google Maps Interactive</strong></p>
+                    <p style="font-size: 0.9rem;"><iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d7554.825233204385!2d100.76944844268559!3d18.77975629688687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1z4Lin4Lix4LiUIOC4l-C4teC5iOC4meC5iOC4suC4mQ!5e0!3m2!1sth!2sth!4v1777288335482!5m2!1sth!2sth" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+                </div>
+                
+            </section>
+
+            <aside class="temple-list-sidebar">
+                <h3>6 พิกัดแนะนำในตัวเมือง</h3>
+                <p style="font-size: 0.85rem; color: #888; margin-bottom: 20px;">
+
+                <div class="temple-route-item">
+                    <div class="route-number">1</div>
+                    <div>
+                        <strong>วัดภูมินทร์</strong>
+                        <p style="font-size: 0.8rem; color: #666;">ชมภาพกระซิบรักและพระอุโบสถจตุรมุข</p>
+                    </div>
+                </div>
+
+                <div class="temple-route-item">
+                    <div class="route-number">2</div>
+                    <div>
+                        <strong>วัดพระธาตุช้างค้ำวรวิหาร</strong>
+                        <p style="font-size: 0.8rem; color: #666;">ไหว้พระธาตุเก่าแก่ศิลปะสมัยสุโขทัย</p>
+                    </div>
+                </div>
+
+                <div class="temple-route-item">
+                    <div class="route-number">3</div>
+                    <div>
+                        <strong>วัดมิ่งเมือง</strong>
+                        <p style="font-size: 0.8rem; color: #666;">ชมวิหารปูนปั้นสีขาวและเสาหลักเมืองน่าน</p>
+                    </div>
+                </div>
+
+                <div class="temple-route-item">
+                    <div class="route-number">4</div>
+                    <div>
+                        <strong>วัดศรีพันต้น</strong>
+                        <p style="font-size: 0.8rem; color: #666;">วิหารสีทองอร่ามและพญานาคเจ็ดเศียร</p>
+                    </div>
+                </div>
+
+                <div class="itinerary-card">
+                    <h4>💡 แนะนำการเดินทาง</h4>
+                    <p style="font-size: 0.9rem; margin-top: 10px; font-weight: 300;">
+                        แนะนำให้เช่า <strong>"รถรางนำเที่ยว"</strong> บริเวณศูนย์บริการนักท่องเที่ยวตรงข้ามวัดภูมินทร์ หรือเช่าจักรยานปั่นวนรอบเมืองได้ง่ายๆ เพราะแต่ละวัดอยู่ใกล้กันมากครับ
+                    </p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <p><a href="index.html" style="color: var(--primary); text-decoration: none;">กลับหน้าหลัก</a> | &copy; 2026 Nan Explorer Project by apinan</p>
+    </footer>
+
+</body>
+</html>

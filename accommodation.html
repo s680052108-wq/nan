@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ที่พักน่าน | พักผ่อนท่ามกลางธรรมชาติและวัฒนธรรม</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --stay-blue: #5d8aa8; --stay-green: #6b8e23; --stay-wood: #a0522d; }
+        body { background-color: #f9f9f9; }
+
+        .hero-stay {
+            height: 45vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+
+        .filter-nav {
+            display: flex; justify-content: center; gap: 15px; margin-top: -25px; position: relative; z-index: 10;
+        }
+
+        .filter-btn {
+            background: white; border: none; padding: 12px 25px; border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); cursor: pointer; font-weight: 600; transition: 0.3s;
+        }
+        .filter-btn:hover { background: var(--primary); color: white; }
+
+        .price-tag {
+            background: var(--accent); color: white; padding: 5px 12px;
+            border-radius: 5px; font-size: 0.85rem; position: absolute; top: 15px; right: 15px;
+        }
+        
+        .stay-type {
+            font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">NAN<span>EXPLORER</span></a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="accommodation.html">ที่พัก</a></li>
+            <li><a href="booking.html" class="btn-contact">จองเลย</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-stay">
+        <div>
+            <h1>ที่พักแนะนำในน่าน</h1>
+            <p>เปลี่ยนคืนธรรมดา ให้เป็นความทรงจำที่แสนพิเศษ</p>
+        </div>
+    </header>
+
+    <div class="filter-nav">
+        <button class="filter-btn">ทั้งหมด</button>
+        <button class="filter-btn"><a href="stay-mountain.html">บนดอย</a>
+<button class="filter-btn"><a href="stay-city.html">ในเมือง</a>
+<button class="filter-btn"><a href="stay-field.html">ริมทุ่งนา</a>
+    </div>
+
+    <main class="container">
+        <div class="grid">
+            <div class="card" style="position: relative;">
+                <div class="price-tag">เริ่มต้น 1,500.-</div>
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600" alt="Stay 1">
+                <div class="card-body">
+                    <span class="stay-type">โฮมสเตย์ | สะปัน</span>
+                    <h3>อุ่นไอมาง (Oun I Mang)</h3>
+                    <p>ที่พักริมน้ำว้าในหมู่บ้านสะปัน บรรยากาศเงียบสงบ ได้ยินเสียงน้ำไหลตลอดคืน</p>
+                    <a href="#" class="read-more">เช็คห้องว่าง</a>
+                </div>
+            </div>
+
+            <div class="card" style="position: relative;">
+                <div class="price-tag">เริ่มต้น 2,200.-</div>
+                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=600" alt="Stay 2">
+                <div class="card-body">
+                    <span class="stay-type">บูทีคโฮเทล | ตัวเมือง</span>
+                    <h3>ศรีน่าน บูทีค</h3>
+                    <p>พักผ่อนอย่างมีสไตล์ในตัวเมืองน่าน เดินทางไปวัดภูมินทร์และถนนคนเดินได้สะดวก</p>
+                    <a href="#" class="read-more">เช็คห้องว่าง</a>
+                </div>
+            </div>
+
+            <div class="card" style="position: relative;">
+                <div class="price-tag">เริ่มต้น 1,200.-</div>
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600" alt="Stay 3">
+                <div class="card-body">
+                    <span class="stay-type">รีสอร์ท | ปัว</span>
+                    <h3>ตูบนาโฮมสเตย์</h3>
+                    <p>สัมผัสวิถีชีวิตชาวนา นอนชมวิวนาข้าวสีเขียวขจีในบรรยากาศเป็นกันเอง</p>
+                    <a href="#" class="read-more">เช็คห้องว่าง</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+     <footer>
+        <p><a href="index.html" style="color: var(--primary); text-decoration: none;">กลับหน้าหลัก</a> | &copy; 2026 Nan Explorer Project by apinan</p>
+    </footer>
+
+</body>
+</html>

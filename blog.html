@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทความและรีวิวท่องเที่ยวน่าน | NAN EXPLORER</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --blog-accent: #bc6c25; }
+        body { background-color: #fff; }
+
+        .blog-hero {
+            padding: 80px 0 40px;
+            background: #fefae0;
+            text-align: center;
+        }
+
+        /* Featured Article - บทความแนะนำ */
+        .featured-post {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            background: #283618;
+            color: white;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-bottom: 60px;
+            align-items: center;
+        }
+        .featured-img { width: 100%; height: 400px; object-fit: cover; }
+        .featured-content { padding: 40px; }
+        .featured-tag { background: var(--blog-accent); color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.8rem; }
+
+        /* Article List */
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        .article-card {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            transition: 0.3s;
+        }
+        .article-card:hover { transform: translateY(-5px); }
+        .article-card img { width: 100%; height: 230px; border-radius: 20px; object-fit: cover; }
+        .article-meta { font-size: 0.85rem; color: #888; margin: 15px 0 10px; }
+        .article-title { font-size: 1.4rem; margin-bottom: 10px; line-height: 1.4; color: #333; }
+        
+        .pagination {
+            display: flex; justify-content: center; gap: 10px; margin: 60px 0;
+        }
+        .page-link {
+            width: 40px; height: 40px; border: 1px solid #ddd; display: flex;
+            align-items: center; justify-content: center; border-radius: 50%;
+            text-decoration: none; color: #333;
+        }
+        .page-link.active { background: var(--blog-accent); color: white; border-color: var(--blog-accent); }
+    </style>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">NAN<span>EXPLORER</span></a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="blog.html">บทความ</a></li>
+            <li><a href="booking.html" class="btn-contact">จองทริป</a></li>
+        </ul>
+    </nav>
+
+    <header class="blog-hero">
+        <div class="container">
+            <h1>Nan Travel Blog</h1>
+            <p>อัปเดตที่เที่ยวใหม่ๆ เทคนิคการเดินทาง และเรื่องราวจากคนในพื้นที่</p>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 40px;">
+        
+        <div class="featured-post"><img src="../Users/User/Pictures/เที่ยวไทย/cffa885d-ef83-42c1-a658-79415cdbd2b5_0.jpg" width="686" height="307">
+            <div class="featured-content">
+                <span class="featured-tag">MUST READ</span>
+                <h2 style="margin: 15px 0; font-size: 2rem;">10 พิกัดถ่ายรูปน่าน 2026 ไปกี่ทีก็ได้รูปสวย</h2>
+                <p style="opacity: 0.8; font-weight: 300; margin-bottom: 25px;">
+                    รวมจุดเช็คอินใหม่ล่าสุด ตั้งแต่คาเฟ่กลางหุบเขาไปจนถึงจุดชมทะเลหมอกที่ยังไม่ค่อยมีใครรู้...
+                </p>
+                <a href="#" class="btn-book" style="background: white; color: #283618;">อ่านต่อที่นี่</a>
+            </div>
+      </div>
+
+        <div class="article-grid">
+            
+            <article class="article-card"><img src="../Users/User/Pictures/เที่ยวไทย/Erabica-coffee-2.jpg" width="900" height="600">
+                <div class="article-meta">25 เมษายน 2026 | โดย Admin</div>
+                <h3 class="article-title">รีวิว 5 ร้านกาแฟสเปเชียลตี้ในเมืองน่านที่คอกาแฟห้ามพลาด</h3>
+                <p style="color: #666;">ไปชิมเมล็ดกาแฟสายพันธุ์น่านแท้ๆ ที่คัดสรรมาอย่างดีจากยอดดอย...</p>
+            </article>
+
+            <article class="article-card"><img src="../Users/User/Pictures/เที่ยวไทย/03เที่ยวน่าน-560x600.png" width="560" height="600">
+                <div class="article-meta">20 เมษายน 2026 | โดย น่านเนิบเนิบ</div>
+                <h3 class="article-title">ขับรถเที่ยวน่านหน้าฝน เตรียมตัวอย่างไรให้ปลอดภัยและสนุก</h3>
+                <p style="color: #666;">เช็คลิสต์สภาพรถและเส้นทางที่ควรระวังในช่วงฤดูมรสุม...</p>
+            </article>
+
+            <article class="article-card"><img src="../Users/User/Pictures/เที่ยวไทย/4c56cd70d91d4e06b01d6a62455efe37~tplv-sdweummd6v-text-logo-v1_QG5hdF8yMDAzOA==_q75.jpeg" width="1440" height="1920">
+                <div class="article-meta">15 เมษายน 2026 | โดย Traveler01</div>
+                <h3 class="article-title">ย้อนรอยประวัติศาสตร์ "ปู่ม่าน ย่าม่าน" จิตรกรรมฝาผนังที่มีชีวิต</h3>
+                <p style="color: #666;">เจาะลึกความหมายแฝงและเรื่องราวความรักผ่านปลายพู่กันของหนานบัวผัน...</p>
+            </article>
+      </div>
+
+        <div class="pagination">
+            <a href="blog.html" class="page-link active">1</a>
+            <a href="#" class="page-link">2</a>
+            <a href="#" class="page-link">3</a>
+            <a href="#" class="page-link">→</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p><a href="index.html" style="color: var(--primary); text-decoration: none;">กลับหน้าหลัก</a> | &copy; 2026 Nan Explorer Project by apinan</p>
+    </footer>
+
+</body>
+</html>
